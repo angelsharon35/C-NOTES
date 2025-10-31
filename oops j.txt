@@ -1,0 +1,444 @@
+#include <iostream>
+using namespace std;
+
+class car {
+    string brand;
+    string model;
+    int price;
+    int year;
+};
+
+int main() {
+    car car1; //creating an object of the class 
+    car
+    car1.brand = "BMW";
+    car1.model = "B-class";
+    car1.year = 2024;
+    
+    return 0;
+}
+
+--------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class car {
+    public:
+    string brand;
+    string model;
+    int price;
+    int year;
+    
+    //function to display the output
+    void display()
+    {
+        cout<<"brand name:"<<brand<<endl;
+        cout<<"model name:"<<model<<endl;
+        cout<<"price:"<<price<<endl;
+        cout<<"year of manufacturing:"<<year<<endl;
+        
+    }
+};
+
+int main() {
+    car car1; //creating an object of the class car 
+    car1.brand = "BMW";
+    car1.model = "B-class";
+    car1.price = 500000;
+    car1.year = 2024;
+    
+    car car2; //creating an object of the class car 
+    car2.brand = "mercedes";
+    car2.model = "g-class";
+    car2.price = 700000;
+    car2.year = 2014;
+    
+    car1.display();//display the output using function
+    car2.display();//display the output using function
+    
+    return 0;
+}
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+  #include <iostream>
+using namespace std;
+
+class car {
+    public:
+    string brand;
+    string model;
+    int price;
+    int year;
+    
+    //function to display the output
+    void display()
+    {
+        cout<<"brand name:"<<brand<<endl;
+        cout<<"model name:"<<model<<endl;
+        cout<<"price:"<<price<<endl;
+        cout<<"year of manufacturing:"<<year<<endl;
+        
+    }
+};
+
+int main() {
+    car car1; //creating an object of the class car 
+    cout<<"enter the brand name:" <<endl;
+    //cin<<car1.brand;
+    getline(cin,car1.brand);
+    cout<<"entre the model name:" <<endl;
+    getline(cin,car1.model);
+    cout<<"enter the price:"<<endl;
+    cin>>car1.price;
+    cout<<"enter the manufacturing year:"<<endl;
+    cin>>car1.year;
+
+    cin.ignore;//buffer values will be ignored
+    
+    car car2; //creating an object of the class car 
+    cout<<"enter the brand name:" <<endl;
+    //cin<<car1.brand;
+    getline(cin,car2.brand);
+    cout<<"entre the model name:" <<endl;
+    getline(cin,car2.model);
+    cout<<"enter the price:"<<endl;
+    cin>>car2.price;
+    cout<<"enter the manufacturing year:"<<endl;
+    cin>>car2.year;
+    
+    car1.display();//display the output using function
+    cout<<endl;
+    car2.display();//display the output using function
+    
+    return 0;
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher{
+private:
+    //data members
+    string name;
+    string subject;
+    int year;
+public:
+    void setdetail(string tname,string tsubject,int tyears)
+    {
+        name = tname;
+        subject = tsubject;
+        year = tyears;
+    }
+    //members function
+    void display()
+    {
+        cout<<"name:"<<name
+            <<",subject:"<<subject
+            <<",year:"<<year<<endl;
+    }
+};
+int main() {
+    // create 2 object
+    Teacher t1,t2,t3;
+    //assign values to object
+    /*t1.name = "riya";
+      t1.subject = "electronics";
+      t1.year = 9;*/
+      
+      t1.setdetail("riya","electronics",9);
+      t2.setdetail("raj","cs",4);
+      t3.setdetail("rakesh","cs",6);
+      
+      t1.display();
+      t2.display();
+      t3.display();
+    
+    
+      return 0;
+}
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class car{
+public:
+     string make;
+     string model;
+     int year;
+     
+     //default constructor(no parameters)
+     car(){
+         make = "BENZ";
+         model = "Xo8";
+         year = 2;
+     }
+     void displayinfo(){ 
+         cout<<year<<""<<make<<""<<model<<endl;
+     }
+};
+int main(){
+    //creating an object using default constructor
+    car myCar;
+    
+    //display the information();
+    myCar.displayinfo();
+    
+    return 0;
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    double salary;
+    
+    //constructor
+    Teacher()
+    {
+        cout << " i am a defalut constructor"<<endl;
+    }
+    void displayinfo()
+    {
+        cout<<"teacher name:"<<name
+            <<",department:"<<dept
+            <<",experience:"<<experience
+            <<",salary:"<<salary<<endl;
+    }
+};    
+int main()
+{
+    Teacher T1; //create an object
+  
+    return 0;
+}
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    double salary;
+    
+    //constructor
+    Teacher()
+    {
+        name = "joy";
+        dept = "english";
+        experience = 7;
+        salary = 35000;
+    }
+    void displayinfo()
+    {
+        cout<<"teacher name:"<<name
+            <<",department:"<<dept
+            <<",experience:"<<experience
+            <<",salary:"<<salary<<endl;
+    }
+};    
+int main()
+{
+    Teacher T1; //create an object
+    //display the information()
+    T1.displayinfo();
+    return 0;
+}
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    double salary;
+    
+    //constructor
+    Teacher()
+    {
+       name = "joy";
+        dept = "english";
+        experience = 7;
+        salary = 35000;
+        cout<<"teacher name:"<<name<<endl;
+        cout<<"department:"<<dept<<endl;
+        cout<<"experience:"<<experience<<endl;
+        cout<<"salary:"<<salary<<endl;
+  
+    }
+};    
+int main()
+{
+    Teacher T1; //create an object
+    //display the information()
+    return 0;
+}
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    int salary;
+    
+    //constructor
+    Teacher()
+    {
+      
+        cout<<"teacher name:"<<"joy"<<endl;
+        cout<<"department:"<<"english"<<endl;
+        cout<<"experience:"<< 7<<endl;
+        cout<<"salary:" << 35000 <<endl;
+  
+    }
+};    
+int main()
+{
+    Teacher T1; 
+    
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    int salary;
+    
+    //constructor
+    Teacher(string n,string d,int e,int s)
+    {
+        cout<<"Teacher name:"<<n<<endl;
+        cout<<"department:"<<d<<endl;
+        cout<<"experience:"<< e<<endl;
+        cout<<"salary:" <<s<<endl;
+    }
+};    
+int main()
+{
+    Teacher T1 ("joy","cse",7,35000); //create an object
+    
+}
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+    public:
+    string name;
+    string dept;
+    int experience;
+    int salary;
+    
+    //constructor
+    Teacher(string n,string d,int e,int s)
+    {
+        cout<<"Teacher name:"<<n<<endl;
+        cout<<"department:"<<d<<endl;
+        cout<<"experience:"<< e<<endl;
+        cout<<"salary:" <<s<<endl;
+    }
+};    
+int main()
+{
+    Teacher T1 ("joy","cse",7,35000); //create an object
+    cout<<endl;
+    Teacher T2 ("brity","cse",3,15000);//create an object
+}
+
+------------------------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+class Movie
+{
+    public:
+    string title;
+    string dirctor;
+    double duration;
+
+    //constructor
+    Movie()
+    {
+        cout<<"Movie title:";
+        getline(cin,title);
+        cout<<"Movie director:";
+        getline(cin,director);
+        cout<<"Movie duration:";
+        cin>>duration;
+    }
+    void display()
+    {
+        cout<<"Movie title:" <<title<<endl;
+        cout<<"Movie director:"<<director<<endl;
+        cout<<"Movie duration:"<<duration<<endl;
+    }
+};
+int main() {
+    Movie M1;
+    
+    M1.display();
+    return 0;
+}
+    ERROR
+---------------------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+class parent
+{
+    public:
+    void food()
+{
+    cout <<"inherited,burger";}
+};
+class Child : public parent //creating the child class and inheriting it
+{ };
+
+int main()
+{
+Child b;
+b.food();
+    return 0;
+}
+
+--------------------------------------------------------------------------------------------------------------------
